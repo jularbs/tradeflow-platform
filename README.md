@@ -26,7 +26,7 @@ A production-ready, microservices-based trading platform demonstrating enterpris
 
 ```bash
 # Clone repository
-git clone <your-repo-url>
+git clone https://github.com/jularbs/tradeflow-platform.git
 cd tradeflow-platform
 
 # Install dependencies
