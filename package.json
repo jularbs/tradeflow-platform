@@ -1,0 +1,43 @@
+{
+  "name": "tradeflow-platform",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "prepare": "husky",
+    "dev": "nx run-many --target=serve --all --parallel=8",
+    "build": "nx run-many --target=build --all",
+    "test": "nx run-many --target=test --all",
+    "test:cov": "nx run-many --target=test --all --coverage",
+    "lint": "nx run-many --target=lint --all",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:clean": "docker-compose down -v",
+    "infra:init": "cd infrastructure/terraform/environments/dev && terraform init",
+    "infra:plan": "cd infrastructure/terraform/environments/dev && terraform plan",
+    "infra:apply": "cd infrastructure/terraform/environments/dev && terraform apply",
+    "infra:destroy": "cd infrastructure/terraform/environments/dev && terraform destroy"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@commitlint/cli": "^20.4.1",
+    "@commitlint/config-conventional": "^20.4.1",
+    "@nx/jest": "^22.4.4",
+    "@nx/node": "^22.4.4",
+    "@nx/workspace": "^22.4.4",
+    "@typescript-eslint/eslint-plugin": "^8.54.0",
+    "@typescript-eslint/parser": "^8.54.0",
+    "eslint": "^9.39.2",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-prettier": "^5.5.5",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "nx": "^22.4.4",
+    "prettier": "^3.8.1",
+    "typescript": "^5.9.3"
+  }
+}

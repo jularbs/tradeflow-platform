@@ -1,0 +1,2 @@
+-- This file is intentionally left empty.
+-- Initialization is now handled by 01-init-databases.sh using environment variables.
