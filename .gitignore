@@ -38,6 +38,9 @@ Thumbs.db
 .terraform/
 .terraform.lock.hcl
 
+#nx
+.nx/cache/
+
 # Docker
 *.log
 
